@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My pastry website</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+        <style>
+            /* Codingal colours, font and the frame of the page. Dark mode later only changes these variables */
+            :root {
+                --bg: #ffffff;
+                --tint: #fff6f5;
+                --text: #333333;
+                --muted: #666666;
+                --line: #d8dde6;
+                --orange: #ff5a43;
+            }
+        
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 72px;
+            }
+        
+            body {
+                padding-top: 56px;
+                background: var(--bg);
+                color: var(--text);
+                font-family: 'Montserrat', Arial, sans-serif;
+                line-height: 1.6;
+            }
+        
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            .navbar-brand {
+                font-weight: 600;
+            }
+        
+            h1 {
+                font-size: clamp(2.2rem, 5vw, 3.5rem);
+                font-weight: 700;
+                line-height: 1.15;
+                letter-spacing: -1px;
+            }
+        
+            .label {
+                font-size: 0.7rem;
+                font-weight: 600;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+                color: var(--muted);
+            }
+        
+            .hl {
+                box-shadow: inset 0 -0.25em var(--orange);
+            }
+        
+            .rule {
+                border-top: 1px solid var(--line);
+            }
+        
+            .navbar {
+                background: var(--bg);
+                border-bottom: 1px solid var(--line);
+            }
+        
+            .navbar-light .navbar-brand,
+            .navbar-light .navbar-nav .nav-link,
+            .navbar-light .navbar-nav .nav-link:hover {
+                color: var(--text);
+                font-size: 0.9rem;
+                font-weight: 600;
+            }
+        
+            .navbar-light .navbar-nav .nav-link.active {
+                color: var(--text);
+                box-shadow: inset 0 -3px var(--orange);
+            }
+        
+            .btn {
+                border-radius: 8px;
+                font-weight: 600;
+                padding: 10px 28px;
+            }
+        
+            .btn-primary {
+                background: var(--orange);
+                border-color: var(--orange);
+                color: #fff;
+            }
+        
+            .btn-primary:hover {
+                background: #e04535;
+                border-color: #e04535;
+            }
+        
+            .btn-outline-primary {
+                border-color: var(--orange);
+                color: var(--orange);
+                background: var(--bg);
+            }
+        
+            .btn-outline-primary:hover {
+                background: #ffedeb;
+                border-color: var(--orange);
+                color: var(--orange);
+            }
+            
+
+            header {
+                background: var(--tint);
+            }
+        
+            footer {
+                border-top: 1px solid var(--line);
+                color: var(--muted);
+            }
+        </style>
+
+    </head>
+    <body>
+        <nav id = "nav"class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div>
+                <a class = "navbar-brand" href="#home">Pastry</a>
+                <button class="navbar-toggler" data-toggle="collapse" data-toggle="#links" aria-lable="Toggle naviguation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="links">
+                    <ul class="navbar-nav ml-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#journey">Journey</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main>
+            <!-- hero with a picture of you. the greeting line is set by script.js -->
+            <header id="home">
+                <div class="container pt-5">
+                    <div class="row align-items-end">
+                        <div class="col-lg-7 mb-5 pb-lg-5">
+                            <p id="greeting" class="label">Welcome to my portfolio</p>
+                            <h1 class="mb-4">I am Cody. I build games, apps and sites that fix <span class="hl">real
+                                    problems</span></h1>
+                            <p class="lead mb-4">Student developer in Class 8. I started with Scratch blocks and now write
+                                JavaScript. Right now I am building a recipe page.</p>
+                            <a class="btn btn-primary mr-2 mb-2" href="#projects">See my work</a><a
+                                class="btn btn-outline-primary mb-2" href="#contact">Say hello</a>
+                        </div>
+                        <div class="col-lg-5">
+                            <img src="https://i.pinimg.com/236x/f4/34/22/f434228c5ab0bfee871277faa8d642dc.jpg" class="img-fluid"
+                                alt="Illustration of Cody, a smiling student with glasses and curly hair, in front of a purple shape" width="500px" height="500px">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section id="about" class="py-5">
+                <div class="container">
+                    <div class="row rule pt-4">
+                        <div class="col-md-3 mb-3">
+                            <p class="label">ABout</p>
+                        </div>
+                        <div class="col-md-9">
+                            <p class="big">I like turning small annoying problems into creative projects</p>
+                            <p class="mt-4"><span class="label">Fun fact</span><br>Did you know the less problems you have the less stress you have</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+      
+            <section id="journey" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Journey</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">How i got here</h2>
+                        <ol class="timeline list-unstyled">
+                            <li><p class="labelmb-1">Step 1</p><h5>Scratch</h5><p>Snapped blocks one on top of another to create a scenario</p></li>
+                             <li><p class="labelmb-1">Step 2</p><h5>App inventor</h5><p>Trained blocks</p></li>
+                              <li><p class="labelmb-1">Step 3</p><h5>Html and CSS</h5><p>Started learning my codes</p></li>
+                               <li><p class="labelmb-1">Step 4</p><h5>JS</h5><p>Writing my codes</p></li>
+                        </ol>
+
+            <section id="projects" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Projects</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">Things i made</h2>
+                        <div class="row">
+                            <div class="col-md-6 mb-5 project scratch">
+                                <img src="https://i.pinimg.com/1200x/f0/4d/14/f04d143009b46032a03711f7a4baca83.jpg" class="img-fluid mb-3" alt="---" loading="lazy">
+                                    <p class="label mb-1">Game &middot; Scratch</p>
+                                    <h5>Pacman</h5>
+                                    <p>Problem:I wanted a game that i could play wholeheartedly with my friends being proud . 
+                                        Fix: I created my own Pacman i game i play it every evening now</p>
+                            </div>
+                            <div class="col-md-6 mb-5 project app invetor">
+                                <img src="https://i.pinimg.com/736x/b1/5b/1d/b15b1d731d08264bdf5ae58bfa737e8b.jpg" class="img-fluid mb-3" alt="---" loading="lazy">
+                                <p class="label mb-1">Game &middot; MIT app inventor</p>
+                                <h5>Healthy choice</h5>
+                                <p>Problem:i kept eating junk food and saying the classic 'i'll start my diet tomorrow'. Fix: i created my own health app no more saying tomorrow strict rules strict diet.</p>
+                            </div>
+                            <div class="col-md-6 mb-5 project web">
+                                <img src="https://i.pinimg.com/736x/85/fc/fb/85fcfb530da520d6c9730ebf5b119294.jpg" class="img-fluid mb-3" alt="---" loading="lazy">
+                                <p class="label mb-1">Game &middot; Html and CSS</p>
+                                <h5>Animal safari</h5>
+                                <p>Problem:I wanted to create my own zoo page , but everything was accomodated in the same place you couldn't tell what for what . 
+                                    Fix: I created my own animal safari where every animal has it's own page .</p>
+                            </div>
+                            <div class="col-md-6 mb-5 project web">
+                                <img src="https://i.pinimg.com/736x/0b/d8/31/0bd831df87dba9efc0967d63f0d13bbd.jpg" class="img-fluid mb-3" alt="---" loading="lazy">
+                                <p class="label mb-1">Game &middot; Html and CSS</p>
+                                <h5>To do list app</h5>
+                                <p>Problem:I kept forgetting eeverything groceries - homework even my  sessions . 
+                                    Fix : i created my own to do list app everything is written in there and once it's done just bar it easy and simple .</p>
+                            </div>
+
+                        </div>
+                    </section>
+        </main>
+
+        
+        <!-- footer -->
+        <footer class="py-4 text-center">&copy; <span id="year"></span> Cody. Built with HTML, CSS, Bootstrap and JavaScript.
+        </footer>
+        
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+
+            // footer year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+        </script>
+    </body>
+</html>

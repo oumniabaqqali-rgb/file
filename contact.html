@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My pastry website</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <style>
+        /* Codingal colours, font and the frame of the page. Dark mode later only changes these variables */
+        :root {
+            --bg: #ffffff;
+            --tint: #fff6f5;
+            --text: #333333;
+            --muted: #666666;
+            --line: #d8dde6;
+            --orange: #ff5a43;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 72px;
+        }
+
+        body {
+            padding-top: 56px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Montserrat', Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        .navbar-brand {
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -1px;
+        }
+
+
+        .label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .hl {
+            box-shadow: inset 0 -0.25em var(--orange);
+        }
+
+        .rule {
+            border-top: 1px solid var(--line);
+        }
+
+        .navbar {
+            background: var(--bg);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .navbar-light .navbar-brand,
+        .navbar-light .navbar-nav .nav-link,
+        .navbar-light .navbar-nav .nav-link:hover {
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .navbar-light .navbar-nav .nav-link.active {
+            color: var(--text);
+            box-shadow: inset 0 -3px var(--orange);
+        }
+
+        .btn {
+            border-radius: 8px;
+            font-weight: 600;
+            padding: 10px 28px;
+        }
+
+        .btn-primary {
+            background: var(--orange);
+            border-color: var(--orange);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: #e04535;
+            border-color: #e04535;
+        }
+
+        .btn-outline-primary {
+            border-color: var(--orange);
+            color: var(--orange);
+            background: var(--bg);
+        }
+
+        .btn-outline-primary:hover {
+            background: #ec240d;
+            border-color: var(--orange);
+            color: var(--orange);
+        }
+
+        header {
+            background: var(--tint);
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+        }
+                body {
+            background-color: #fff6f5;
+            padding-top:90px
+        }
+        
+        h1 {
+            color: black;
+        }
+
+        .card-label {
+            font-size: 15px;
+            color: #fc5d5d;
+            text-transform: uppercase;
+            border-radius:20px
+        }
+
+        pre {
+            font-size: 14px;
+            color: #f3d7a2;
+        }
+       .contact-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+
+.contact-content img {
+    width: 700px;
+    height:300px;
+}
+
+.contact-content .card {
+    width: 800px;
+    height:300px;
+}
+.right-decoration {
+    position: absolute;
+    right: 20px;
+    top: 250px;
+}
+
+.right-decoration img {
+    width: 180px;
+}
+    </style>
+
+</head>
+
+<body>
+    <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div>
+            <a class="navbar-brand" href="#home">Pastry</a>
+            <button class="navbar-toggler" data-toggle="collapse" data-toggle="#links" aria-lable="Toggle naviguation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="links">
+                <ul class="navbar-nav ml-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+                        About
+                    </a>
+                
+                    <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                        <a class="dropdown-item" href="about.html#story">Our Story</a>
+                        <a class="dropdown-item" href="about.html#mission">Our Mission</a>
+                        <a class="dropdown-item" href="about.html#values">Our Values</a>
+                        <a class="dropdown-item" href="about.html#why-us">Why Choose Us?</a>
+                    </div>
+                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="journey.html">Journey</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+<div class="container">
+    <h1 class="mb-1">Contact infos</h1>
+    <p class="text-muted mb-4"></p>
+
+<div class="contact-content">
+
+    <!-- CARD -->
+    <div class="card shadow-sm mb-3" style="max-width: 400px;">
+        <div class="card-body">
+
+            <h5 class="card-title" style="color: rgb(236, 79, 79);">
+                Contact details
+            </h5>
+
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <span class="card-label">Name:</span> Mayoum
+                    <strong id="Oumnia">-</strong>
+                </li>
+
+                <li class="list-group-item">
+                    <span class="card-label">Phone:</span> 0636517112
+                    <strong id="phone">-</strong>
+                </li>
+
+                <li class="list-group-item">
+                    <span class="card-label">Country:</span> Morocco
+                    <strong id="country">-</strong>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="col-lg-5">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJKzynfYLVh-nTTP0KICHEnIhP033gXaNKk23oMekMWYZPoX6HH_sAWEY&s=10"
+            class="img-fluid">
+    </div>
+
+</div>
+
+    
+    <!-- footer -->
+    <footer class="py-4 text-center">&copy; <span id="year"></span> Mayoum. Built with HTML, CSS, Bootstrap and
+        JavaScript.
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+
+        // footer year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+    </script>
+</body>
+
+</html>
